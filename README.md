@@ -1,10 +1,12 @@
 # Calculadora de Propinas
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/fe3186/deploy-status)](https://calculadora-propinas-fe3186.netlify.app/)
+
 Aplicación web para calcular propinas en restaurantes. Permite seleccionar ítems del menú, gestionar una orden y calcular automáticamente el subtotal, propina y total a pagar.
 
 ## Demo
 
-![Calculadora de Propinas](https://placehold.co/800x400?text=Calculadora+de+Propinas)
+[https://calculadora-propinas-fe3186.netlify.app/](https://calculadora-propinas-fe3186.netlify.app/)
 
 ## Tecnologías
 
@@ -107,7 +109,7 @@ La renderización condicional de la sección de orden evita mostrar componentes 
     <OrderTotals order={order} tip={tip} placeOrder={placeOrder} />
   </>
 ) : (
-  <p className="text-center">La orden esta vacia</p>
+  <p className="text-center">La orden está vacía</p>
 )}
 ```
 
