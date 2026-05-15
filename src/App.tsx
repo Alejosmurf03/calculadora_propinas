@@ -33,7 +33,7 @@ function App() {
               <OrderTotals order={order} tip={tip} placeOrder={placeOrder} />
             </>
           ) : (
-            <p className="text-center">La orden esta vacía</p>
+            <p className="text-center">La orden está vacía</p>
           )}
         </div>
       </main>

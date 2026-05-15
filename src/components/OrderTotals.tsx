@@ -48,7 +48,7 @@ export default function OrderTotals({
         disabled={totalAmount === 0}
         onClick={placeOrder}
       >
-        Guardar Order
+        Guardar Orden
       </button>
     </>
   );
